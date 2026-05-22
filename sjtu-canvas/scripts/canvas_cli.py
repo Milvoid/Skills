@@ -29,10 +29,10 @@ except ImportError:  # pragma: no cover - supports direct script execution.
     )
 
 
-CACHE_DIR = Path(os.environ.get("CANVAS_CACHE_DIR", "~/.cache/canvas-lms-cli")).expanduser()
+CACHE_DIR = Path(os.environ.get("CANVAS_CACHE_DIR", "~/.cache/sjtu-canvas-cli")).expanduser()
 COURSES_CACHE = CACHE_DIR / "courses.json"
 ASSIGNMENT_DIR = CACHE_DIR / "assignments"
-DEFAULT_DOWNLOAD_DIR = Path(os.environ.get("CANVAS_DOWNLOAD_DIR", "./canvas-downloads")).expanduser()
+DEFAULT_DOWNLOAD_DIR = Path(os.environ.get("CANVAS_DOWNLOAD_DIR", "./sjtu-canvas-downloads")).expanduser()
 
 
 class LinkParser(HTMLParser):
@@ -66,7 +66,7 @@ def main(argv: list[str] | None = None) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="canvas",
-        description="Canvas LMS course and assignment helper.",
+        description="SJTU Canvas course and assignment helper.",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 

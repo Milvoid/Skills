@@ -11,7 +11,7 @@ Each top-level directory is a standalone skill directory. Copy a directory into 
 | `apple-calendar` | Manage Apple Calendar events on macOS | `apple-calendar-cli` |
 | `apple-notes` | Manage Apple Notes on macOS | `memo` |
 | `apple-reminders` | Manage Apple Reminders on macOS | `remindctl` |
-| `canvas-lms` | Query Canvas LMS courses, assignments, and files | included Python wrapper, Canvas API token |
+| `sjtu-canvas` | Query SJTU Canvas courses, assignments, and files | included Python wrapper, Canvas API token |
 | `daily-brief` | Build a concise multi-source daily digest | configured local sources |
 | `imap-mail-reader` | Read-only IMAP mail listing, search, and reading | included Python wrapper |
 | `intelli-gallery` | Query a local image search service | included HTTP wrapper |
@@ -28,10 +28,10 @@ Each top-level directory is a standalone skill directory. Copy a directory into 
 
 ## Wrapper Configuration
 
-`canvas-lms`:
+`sjtu-canvas`:
 
 ```bash
-export CANVAS_BASE_URL="https://canvas.example.edu/"
+export CANVAS_BASE_URL="https://oc.sjtu.edu.cn/"
 export CANVAS_AUTH_TOKEN="..."
 ```
 

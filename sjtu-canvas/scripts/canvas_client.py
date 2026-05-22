@@ -11,6 +11,7 @@ from urllib.parse import unquote, urljoin, urlparse
 import requests
 
 DEFAULT_TIMEOUT = 30
+DEFAULT_CANVAS_BASE_URL = "https://oc.sjtu.edu.cn/"
 
 
 class CanvasError(RuntimeError):
@@ -44,10 +45,8 @@ class CanvasClient:
         token: str | None = None,
         timeout: int = DEFAULT_TIMEOUT,
     ) -> None:
-        base_url = base_url or os.environ.get("CANVAS_BASE_URL", "").strip()
+        base_url = base_url or os.environ.get("CANVAS_BASE_URL", DEFAULT_CANVAS_BASE_URL).strip()
         token = token or os.environ.get("CANVAS_AUTH_TOKEN", "").strip()
-        if not base_url:
-            raise CanvasError("Missing Canvas base URL. Set CANVAS_BASE_URL.")
         if not token:
             raise CanvasError("Missing Canvas auth token. Set CANVAS_AUTH_TOKEN.")
         self.base_url = base_url.rstrip("/") + "/"

@@ -15,7 +15,7 @@ Read source choices from the user's request or environment-specific notes. If no
 
 Typical sources:
 
-- Canvas LMS: `python3 ../canvas-lms/scripts/canvas ...`
+- SJTU Canvas: `python3 ../sjtu-canvas/scripts/canvas ...`
 - IMAP mail: `python3 ../imap-mail-reader/scripts/imap-mail ...`
 - Apple Reminders: `remindctl ... --json`
 - Apple Calendar: `apple-calendar-cli ... --json`
@@ -38,10 +38,10 @@ Typical sources:
 ## Example Commands
 
 ```bash
-python3 ../canvas-lms/scripts/canvas update-courses
-python3 ../canvas-lms/scripts/canvas list-courses
-python3 ../canvas-lms/scripts/canvas update-assignments "Course Name"
-python3 ../canvas-lms/scripts/canvas list-assignments "Course Name"
+python3 ../sjtu-canvas/scripts/canvas update-courses
+python3 ../sjtu-canvas/scripts/canvas list-courses
+python3 ../sjtu-canvas/scripts/canvas update-assignments "Course Name"
+python3 ../sjtu-canvas/scripts/canvas list-assignments "Course Name"
 ```
 
 ```bash

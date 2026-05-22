@@ -1,13 +1,13 @@
 ---
-name: canvas-lms
-description: Use a local Canvas LMS CLI to list courses, inspect assignments, download course files, and download assignment attachments from a configured Canvas instance.
+name: sjtu-canvas
+description: Use a local CLI for Shanghai Jiao Tong University Canvas at oc.sjtu.edu.cn to list courses, inspect assignments, download course files, and download assignment attachments.
 ---
 
-# Canvas LMS
+# SJTU Canvas
 
-Use this skill when the user needs Canvas LMS course, assignment, courseware, or attachment data.
+Use this skill when the user needs Shanghai Jiao Tong University Canvas course, assignment, courseware, or attachment data.
 
-This public version is generic. It does not include any institution-specific URL, token, cache, or course names.
+This public version keeps the SJTU Canvas endpoint and workflow, but does not include any auth token, credential file, cache, or user-specific course data.
 
 ## Public Wrapper
 
@@ -37,10 +37,10 @@ python3 scripts/canvas download-assignment-files "Course Name" "Assignment Name"
 
 Set credentials outside the repository:
 
-- `CANVAS_BASE_URL`, for example `https://canvas.example.edu/`
-- `CANVAS_AUTH_TOKEN`
-- `CANVAS_CACHE_DIR`, optional cache directory; default `~/.cache/canvas-lms-cli`
-- `CANVAS_DOWNLOAD_DIR`, optional default download directory; default `./canvas-downloads`
+- `CANVAS_AUTH_TOKEN`, required
+- `CANVAS_BASE_URL`, optional; default `https://oc.sjtu.edu.cn/`
+- `CANVAS_CACHE_DIR`, optional cache directory; default `~/.cache/sjtu-canvas-cli`
+- `CANVAS_DOWNLOAD_DIR`, optional default download directory; default `./sjtu-canvas-downloads`
 
 ## Agent Rules
 
